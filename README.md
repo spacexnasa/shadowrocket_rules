@@ -1,0 +1,2 @@
+# shadowrocket_rules
+shadowrocket_rules
