@@ -1,7 +1,7 @@
 # NAME: Google
 # AUTHOR: YYDS666
-# UPDATED: 2026-11-28 08:47:51
-# TOTAL: 7498
+# UPDATED: 2026-11-30 07:27:33
+# TOTAL: 7324
 DOMAIN-SUFFIX,0emm.com
 DOMAIN-SUFFIX,1e100.net
 DOMAIN-SUFFIX,1ucrs.com
@@ -132,6 +132,7 @@ DOMAIN-SUFFIX,g.page
 DOMAIN-SUFFIX,gateway.dev
 DOMAIN-SUFFIX,gbiz
 DOMAIN-SUFFIX,gcr.io
+DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,gerritcodereview.com
 DOMAIN-SUFFIX,get.app
 DOMAIN-SUFFIX,get.dev
@@ -747,7 +748,18 @@ IP-CIDR,136.36.53.176/28,no-resolve
 IP-CIDR,136.36.53.192/26,no-resolve
 IP-CIDR,136.36.54.0/23,no-resolve
 IP-CIDR,136.36.56.0/21,no-resolve
-IP-CIDR,136.36.64.0/20,no-resolve
+IP-CIDR,136.36.64.0/21,no-resolve
+IP-CIDR,136.36.72.0/22,no-resolve
+IP-CIDR,136.36.76.0/23,no-resolve
+IP-CIDR,136.36.78.0/26,no-resolve
+IP-CIDR,136.36.78.128/25,no-resolve
+IP-CIDR,136.36.78.64/28,no-resolve
+IP-CIDR,136.36.78.80/30,no-resolve
+IP-CIDR,136.36.78.85/32,no-resolve
+IP-CIDR,136.36.78.86/31,no-resolve
+IP-CIDR,136.36.78.88/29,no-resolve
+IP-CIDR,136.36.78.96/27,no-resolve
+IP-CIDR,136.36.79.0/24,no-resolve
 IP-CIDR,136.36.8.0/22,no-resolve
 IP-CIDR,136.36.80.0/23,no-resolve
 IP-CIDR,136.36.82.0/26,no-resolve
@@ -1009,6 +1021,7 @@ IP-CIDR,136.40.0.0/14,no-resolve
 IP-CIDR,136.44.0.0/15,no-resolve
 IP-CIDR,136.46.0.0/16,no-resolve
 IP-CIDR,136.47.0.0/21,no-resolve
+IP-CIDR,136.47.10.0/23,no-resolve
 IP-CIDR,136.47.12.0/27,no-resolve
 IP-CIDR,136.47.12.128/25,no-resolve
 IP-CIDR,136.47.12.32/28,no-resolve
@@ -1023,7 +1036,15 @@ IP-CIDR,136.47.14.0/23,no-resolve
 IP-CIDR,136.47.16.0/20,no-resolve
 IP-CIDR,136.47.32.0/19,no-resolve
 IP-CIDR,136.47.64.0/18,no-resolve
-IP-CIDR,136.47.8.0/22,no-resolve
+IP-CIDR,136.47.8.0/26,no-resolve
+IP-CIDR,136.47.8.128/25,no-resolve
+IP-CIDR,136.47.8.64/29,no-resolve
+IP-CIDR,136.47.8.72/31,no-resolve
+IP-CIDR,136.47.8.74/32,no-resolve
+IP-CIDR,136.47.8.76/30,no-resolve
+IP-CIDR,136.47.8.80/28,no-resolve
+IP-CIDR,136.47.8.96/27,no-resolve
+IP-CIDR,136.47.9.0/24,no-resolve
 IP-CIDR,136.48.0.0/22,no-resolve
 IP-CIDR,136.48.100.0/23,no-resolve
 IP-CIDR,136.48.102.0/25,no-resolve
@@ -1836,7 +1857,7 @@ IP-CIDR,136.51.29.226/31,no-resolve
 IP-CIDR,136.51.29.228/30,no-resolve
 IP-CIDR,136.51.29.232/29,no-resolve
 IP-CIDR,136.51.29.240/28,no-resolve
-IP-CIDR,136.51.30.0/26,no-resolve
+IP-CIDR,136.51.30.0/25,no-resolve
 IP-CIDR,136.51.30.128/30,no-resolve
 IP-CIDR,136.51.30.132/31,no-resolve
 IP-CIDR,136.51.30.134/32,no-resolve
@@ -1844,12 +1865,6 @@ IP-CIDR,136.51.30.136/29,no-resolve
 IP-CIDR,136.51.30.144/28,no-resolve
 IP-CIDR,136.51.30.160/27,no-resolve
 IP-CIDR,136.51.30.192/26,no-resolve
-IP-CIDR,136.51.30.64/29,no-resolve
-IP-CIDR,136.51.30.72/30,no-resolve
-IP-CIDR,136.51.30.76/31,no-resolve
-IP-CIDR,136.51.30.78/32,no-resolve
-IP-CIDR,136.51.30.80/28,no-resolve
-IP-CIDR,136.51.30.96/27,no-resolve
 IP-CIDR,136.51.31.0/24,no-resolve
 IP-CIDR,136.51.32.0/21,no-resolve
 IP-CIDR,136.51.40.0/28,no-resolve
@@ -2484,7 +2499,16 @@ IP-CIDR,136.60.55.46/32,no-resolve
 IP-CIDR,136.60.55.48/28,no-resolve
 IP-CIDR,136.60.55.64/26,no-resolve
 IP-CIDR,136.60.56.0/21,no-resolve
-IP-CIDR,136.60.64.0/22,no-resolve
+IP-CIDR,136.60.64.0/25,no-resolve
+IP-CIDR,136.60.64.128/26,no-resolve
+IP-CIDR,136.60.64.192/29,no-resolve
+IP-CIDR,136.60.64.200/30,no-resolve
+IP-CIDR,136.60.64.204/31,no-resolve
+IP-CIDR,136.60.64.207/32,no-resolve
+IP-CIDR,136.60.64.208/28,no-resolve
+IP-CIDR,136.60.64.224/27,no-resolve
+IP-CIDR,136.60.65.0/24,no-resolve
+IP-CIDR,136.60.66.0/23,no-resolve
 IP-CIDR,136.60.68.0/25,no-resolve
 IP-CIDR,136.60.68.128/26,no-resolve
 IP-CIDR,136.60.68.192/28,no-resolve
@@ -3037,6 +3061,7 @@ IP-CIDR,192.107.133.0/24,no-resolve
 IP-CIDR,192.119.16.0/20,no-resolve
 IP-CIDR,192.149.17.0/24,no-resolve
 IP-CIDR,192.158.28.0/22,no-resolve
+IP-CIDR,192.166.140.0/22,no-resolve
 IP-CIDR,192.178.0.0/15,no-resolve
 IP-CIDR,192.19.120.0/24,no-resolve
 IP-CIDR,192.19.255.0/24,no-resolve
